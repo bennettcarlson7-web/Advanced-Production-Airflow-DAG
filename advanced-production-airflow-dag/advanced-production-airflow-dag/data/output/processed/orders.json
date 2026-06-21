@@ -1,0 +1,9 @@
+[
+  {
+    "id": 101,
+    "customer_id": 1,
+    "amount": 125.5,
+    "source": "orders",
+    "processed_at": "2026-06-21T14:41:50.093025+00:00"
+  }
+]

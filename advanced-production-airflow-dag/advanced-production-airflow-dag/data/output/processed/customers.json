@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Ada",
+    "source": "customers",
+    "processed_at": "2026-06-21T14:41:50.092678+00:00"
+  },
+  {
+    "id": 2,
+    "name": "Linus",
+    "source": "customers",
+    "processed_at": "2026-06-21T14:41:50.092694+00:00"
+  }
+]
